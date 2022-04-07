@@ -14,9 +14,9 @@ Here, there are two ADF Pipelines. Pipeline 1 will load data to Azure SQL Table.
 ![image](https://user-images.githubusercontent.com/64379307/162095837-af8ea0f7-c10f-4055-abb7-852e64c7a8d8.png)
 
 Pipeline has Lookup activity and If activity which has web activity to refresh power BI dataset Here, Power BI Imported Dataset will refresh once new entry comes to Azure SQL Table. Look up activity is checking based on flag, new data loaded to table or not. If flag is true then and then if activity execute Web activity which refresh power BI using rest API.
+
 ![image](https://user-images.githubusercontent.com/64379307/162095890-fa987e47-ad15-47fe-a6f1-976f6e9bc9d8.png)
 ![image](https://user-images.githubusercontent.com/64379307/162095916-d9226038-73c8-44cf-b2f0-52f06c60a2f3.png)
-
 ![image](https://user-images.githubusercontent.com/64379307/162095939-73b62d74-55a9-43c3-b938-23d1262d0bab.png)
 
 
