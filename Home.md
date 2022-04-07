@@ -17,7 +17,7 @@ Pipeline has Lookup activity and If activity which has web activity to refresh p
 
 ![image](https://user-images.githubusercontent.com/64379307/162095890-fa987e47-ad15-47fe-a6f1-976f6e9bc9d8.png)
 ![image](https://user-images.githubusercontent.com/64379307/162095916-d9226038-73c8-44cf-b2f0-52f06c60a2f3.png)
-![image](https://user-images.githubusercontent.com/64379307/162095939-73b62d74-55a9-43c3-b938-23d1262d0bab.png)
+
 
 
 Azure Logic Apps Only Now let’s explore second options, here you are just triggering Logic Apps. It can trigger based on time e.g. every minutes or every second. If condition match then workflow perform actions else it does not do anything. Here, Logic Apps has a trigger which is trigger and execute workflow or series of steps when http request is received.
